@@ -24,16 +24,15 @@ $movies[] = "Iron Man";
 echo "<br>";
 echo "Počet filmů v poli: " . count($movies);
 
-echo "<ul>";;
+echo "<ol>";;
 foreach ($movies as $movie) {
     echo "<li>$movie</li>";
 }
-echo "</ul>";
+echo "</ol>";
 echo "<br>";
 echo "<h1>Úkol C</h1>";
 $grades = [1, 2, 1, 3, 2, 1, 4];
-$grades = 1 + 2 + 1 + 3 + 2 + 1 + 4;
-foreach ($grades as $grade) {
-    $grade = $grades[1] / 7;
+foreach ($grades as $sum) {
+    $sum += array_sum($grades);
 
 }
