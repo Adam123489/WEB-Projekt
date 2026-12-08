@@ -1,3 +1,3 @@
 <?php
 
-echo "Ahoj světe!";
+echo "Adam Neděle";
