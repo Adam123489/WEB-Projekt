@@ -37,7 +37,8 @@ foreach ($points as $point) {
         if ($point >= 25) {
             $vyborny = $point - 7;
             echo "<p>Počet výborných žáků (≥ 25 bodů): </p>" . "<li>$vyborny</li>" . "<h3> žáků</h3>";
-        }
+            echo "<p>Počet výborných žáků (≥ 25 bodů): </p>" . "<li>$vyborny</li>" . "<h3> žáků</h3>";
 
+        }
     }
 }
